@@ -1,0 +1,12 @@
+
+اسم المستخدم وكلمة السر لنظام لينكس 
+login name = frappe
+password   = eggarf
+
+اسم المستخدم وكلمة سر برنامج erpnext
+login name = Administrator
+password   = admin
+
+رابط تشغيل البرنامج في المتصفح 
+http://localhost
+
